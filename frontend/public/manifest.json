@@ -1,0 +1,19 @@
+{
+  "name": "Лисий Кинозал — Пульт",
+  "short_name": "Кинозал Пульт",
+  "description": "Уютный пульт для домашнего кинотеатра Лисий Кинозал",
+  "start_url": "/remote",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111216",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "/fox-avatar.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "custom-embed-example",
+    "name": "Свой iframe-источник (шаблон)",
+    "enabled": false,
+    "mode": "embed",
+    "categories": ["turkish", "movie", "horror"],
+    "embedUrlTemplate": "https://example-player.invalid/embed?kp={kpId}&s={season}&e={episode}"
+  },
+  {
+    "id": "custom-site-example",
+    "name": "Пример внешнего каталога (шаблон парсера)",
+    "enabled": false,
+    "mode": "scrape",
+    "categories": ["turkish", "movie", "horror"],
+    "baseUrl": "https://example-site.invalid",
+    "catalogUrl": "https://example-site.invalid/catalog/",
+    "searchUrlTemplate": "https://example-site.invalid/search?q={query}",
+    "itemSelector": ".film-card",
+    "titleSelector": ".film-card__title",
+    "linkSelector": "a.film-card__link",
+    "posterSelector": "img",
+    "yearSelector": ".film-card__year",
+    "iframeSelector": "iframe[data-src], iframe[src]",
+    "videoSelector": "video source[src], video[src]"
+  }
+]
